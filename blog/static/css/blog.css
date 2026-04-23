@@ -1,0 +1,47 @@
+.page-header {
+    background-color: #4ec1e4;
+    margin-top: 0;
+    padding: 20px 20px 20px 40px;
+}
+
+.page-header h1, .page-header h1 a, .page-header h1 a:visited, .page-header h1 a:active {
+    color: #ffffff;
+    font-size: 40pt;
+    text-decoration: rgb(233, 127, 7);
+}
+
+.content {
+    margin-left: 45px;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Lobster', 'Times New Roman';
+    text-decoration: rgb(148, 189, 36);
+}
+
+.date {
+    color: #2e06be;
+}
+
+.save {
+    float: right;
+}
+
+.post-form textarea, .post-form input {
+    width: 100%;
+}
+
+.top-menu, .top-menu:hover, .top-menu:visited {
+    color: #be5d0c;
+    float: right;
+    font-size: 40pt;
+    margin-right: 50px;
+}
+
+.post {
+    margin-bottom: 40px;
+}
+
+.post h2 a, .post h2 a:visited {
+    color: #ec0404;
+}
